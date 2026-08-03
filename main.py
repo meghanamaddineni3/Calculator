@@ -1,2 +1,1 @@
 print("Calculator Application")
-print()
